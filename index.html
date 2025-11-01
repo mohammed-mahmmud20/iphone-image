@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Scrolling JS</title>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h2><a href="#" class="logo"><img src="./img/logo.png" alt=""></a></h2>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </header>
+            <section class="content">
+                <div class="text">
+                    <h1>Iphone</h1>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione, modi. Sunt vel harum perferendis recusandae reiciendis ea illum sit necessitatibus.</p>
+                    <button>All Prodact</button>
+                </div>
+                <div class="image">
+                    <img src="./img/0.png" id="img" alt="">
+                </div>
+            </section>
+            <section class="icon">
+                <img src="img/0.png" onclick="phones(this.src); colors ('#000')" />
+                <img src="img/1.png" onclick="phones(this.src); colors ('#247ec8')"/>
+                <img src="img/2.png" onclick="phones(this.src); colors ('#1e1e1e')"/>
+                <img src="img/3.png" onclick="phones(this.src); colors ('#c79b53')" />
+                <img src="img/4.png" onclick="phones(this.src); colors ('#c82525')" />
+            </section>
+        </div>
+
+
+
+        <script src="main.js"></script>
+    </body>
+</html>
